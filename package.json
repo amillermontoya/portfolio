@@ -1,0 +1,19 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "portfolio Adams Miller",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amillermontoya/portfolio.git"
+  },
+  "author": "Adams Miller",
+  "license": "UNLICENSED",
+  "bugs": {
+    "url": "https://github.com/amillermontoya/portfolio/issues"
+  },
+  "homepage": "https://github.com/amillermontoya/portfolio#readme"
+}
